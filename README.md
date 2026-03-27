@@ -128,21 +128,26 @@ During development, the following exercises were performed:
 
 ---
 
-## 📝 Future Enhancements
+##  Dashboard Output Images
 
-- Integration with live hardware or IoT data sources.
-- Advanced ML-driven anomaly detection.
-- Multi-user role-based dashboard access.
-- Cloud deployment for large-scale monitoring.
+<img width="1206" height="450" alt="newplot" src="https://github.com/user-attachments/assets/fabdc7ed-0db0-43a6-a831-1451f5a12498" />
+
+<img width="1206" height="450" alt="newplot2" src="https://github.com/user-attachments/assets/07e35a45-5b51-4dfd-9282-6e76760a0853" />
+
+<img width="1206" height="450" alt="newplot3" src="https://github.com/user-attachments/assets/013470e5-dd02-4889-8749-73baec1f0503" />
+
+<img width="1206" height="450" alt="newplot4" src="https://github.com/user-attachments/assets/ead9213b-ed29-41a5-8141-83b77b31b75f" />
 
 ---
 
-## 📚 References
+## Intership Completion Certificate
 
-- [PostgreSQL Documentation](https://www.postgresql.org/docs/)
-- [Python Official Docs](https://docs.python.org/3/)
-- [Streamlit Documentation](https://docs.streamlit.io/)
-- [Plotly Python](https://plotly.com/python/)
-- [Psycopg2](https://www.psycopg.org/)
-- [python-dotenv](https://pypi.org/project/python-dotenv/)
+<img width="612" height="792" alt="0" src="https://github.com/user-attachments/assets/bdcff54d-967e-4d36-ad97-6f4e0dda943d" />
+
+
+
+
+
+
+
 
